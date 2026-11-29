@@ -51,11 +51,11 @@ Run the tests with Node.js 24. There are no dependencies to install.
 npm test
 ```
 
-## Publish to GitHub Packages
+## Publishing a new version
 
-1. Create the `F-Reza/bd-currency-format` repository and commit the extracted project contents to its `main` branch. Include `.github/workflows/publish.yml` at the repository root.
-2. Open **Actions → Publish to GitHub Packages → Run workflow** and select `main`.
-3. When the workflow succeeds, check the repository's **Packages** section for version `1.0.0`. In the package settings, set visibility to **Public** if you want it to appear to visitors on your profile.
-4. For later versions, increment the version in `package.json` before running the workflow again.
+1. Update the version in `package.json`.
+2. Run `npm test`, then commit and push the changes to `main`.
+3. Open **Actions → Publish to GitHub Packages → Run workflow** and select `main`.
+4. After the workflow succeeds, confirm that the new version is marked **Latest** on the package page.
 
 [GitHub Packages npm registry documentation](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry)
