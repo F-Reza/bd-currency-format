@@ -1,0 +1,29 @@
+{
+  "name": "@f-reza/bd-currency-format",
+  "version": "1.0.0",
+  "description": "Format and parse Bangladeshi taka amounts in Bangla or English digits.",
+  "type": "commonjs",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "bangladesh",
+    "bangla",
+    "bdt",
+    "currency",
+    "taka"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/F-Reza/bd-currency-format.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
